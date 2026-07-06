@@ -127,6 +127,14 @@ def apply_style():
             color: #16181d;
         }
 
+        .stApp,
+        .stApp p,
+        .stApp span,
+        .stApp label,
+        .stApp li {
+            color: #111827;
+        }
+
         .block-container {
             max-width: 1160px;
             padding-top: 1.4rem;
@@ -197,15 +205,44 @@ def apply_style():
         }
 
         .stTextArea textarea {
+            background: #ffffff;
             border-radius: 8px;
             border: 1px solid #d1d5db;
+            color: #111827;
             font-size: 0.94rem;
             line-height: 1.55;
         }
 
+        .stTextArea textarea::placeholder {
+            color: #6b7280;
+            opacity: 1;
+        }
+
         div[data-baseweb="select"] > div,
         div[role="radiogroup"] label {
+            background: #ffffff;
+            color: #111827;
             border-radius: 8px;
+        }
+
+        div[data-baseweb="select"] span,
+        div[data-baseweb="select"] input,
+        div[role="radiogroup"] label span,
+        div[role="radiogroup"] label p,
+        label[data-testid="stWidgetLabel"] p {
+            color: #111827;
+        }
+
+        div[data-baseweb="popover"],
+        ul[role="listbox"],
+        li[role="option"] {
+            background: #ffffff;
+            color: #111827;
+        }
+
+        li[role="option"]:hover {
+            background: #fff1f2;
+            color: #111827;
         }
 
         div[data-testid="stFileUploader"] {
@@ -215,8 +252,36 @@ def apply_style():
             padding: 10px;
         }
 
+        div[data-testid="stFileUploader"] * {
+            color: #111827;
+        }
+
+        div[data-testid="stFileUploader"] button {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            color: #111827;
+            border-radius: 8px;
+        }
+
+        div[data-testid="stFileUploader"] button:hover {
+            background: #fff1f2;
+            border-color: #e11d48;
+            color: #111827;
+        }
+
         div[data-testid="stCaptionContainer"] {
             color: #6b7280;
+        }
+
+        div[data-testid="stCaptionContainer"] p,
+        div[data-testid="stCaptionContainer"] span {
+            color: #6b7280;
+        }
+
+        details,
+        details p,
+        details span {
+            color: #111827;
         }
 
         .small-note {
